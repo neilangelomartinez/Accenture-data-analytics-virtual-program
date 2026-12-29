@@ -1,3 +1,7 @@
+# Social Buzz content analysis
+
+Compare the [top five content categories](SocialBuzz_Top5Categories.xlsx) with the [final presentation](Data%20Analytics%20-%20Task%203_Final.pptx). This is a virtual program case study.
+
 Client name: Social Buzz
 
 Client industry: Social media & content creation
